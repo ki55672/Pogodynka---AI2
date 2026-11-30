@@ -1,0 +1,18 @@
+li {
+  margin-bottom: 5px;
+}
+
+.delete {
+  margin-left: 5px;
+  color: red;
+  background-color: white;
+  border: 1px solid red;
+  border-radius: 4px;
+  padding: 3px 6px;
+  cursor: pointer;
+}
+
+.delete:hover {
+  background-color: red;
+  color: white;
+}

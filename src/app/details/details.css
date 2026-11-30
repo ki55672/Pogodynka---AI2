@@ -1,0 +1,35 @@
+.details-container {
+  padding: 15px;
+}
+
+.person {
+  border: 1px solid gray;
+  background-color: white;
+  width: 280px;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 10px;
+}
+
+dd {
+  margin: 0;
+}
+
+.address {
+  background-color: #eeeeee;
+}
+
+.alert {
+  color: red;
+  margin-top: 20px;
+}
