@@ -1,0 +1,55 @@
+.container {
+  max-width: 1000px;
+  margin: 25px auto;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: 70% 20% 10%;
+  align-items: center;
+  border: 1px solid black;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: white;
+}
+
+.title {
+  font-size: 20px;
+}
+
+.deadline span {
+  display: inline-block;
+  background-color: orange;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.actions {
+  text-align: right;
+}
+.new-task {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.new-task input,
+.new-task button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.new-task input[type="text"] {
+  flex: 1;
+}
+.task.completed .title {
+  text-decoration: line-through;
+  color: gray;
+}
+.archive-button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
